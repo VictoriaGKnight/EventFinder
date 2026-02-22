@@ -39,3 +39,53 @@
   font-size: 14px;
   font-weight: 600;
 }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.detail-container,
+.detail-card {
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (max-width: 480px) {
+  .detail-container {
+    padding: 1rem;      
+    margin: 0;
+  }
+
+  .detail-card {
+    padding: 1rem;      
+    border-radius: 0.75rem;
+  }
+
+  .detail-image {
+    width: 100%;
+    height: auto;
+    max-height: 14rem;  
+    object-fit: cover;
+  }
+
+  .detail-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .detail-actions a,
+  .detail-actions button {
+    width: 100%;
+    min-height: 44px;   
+    text-align: center;
+  }
+
+  .detail-title {
+    font-size: 2rem;
+    line-height: 1.1;
+  }
+}
